@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@import "@fontsource/hind-siliguri/400.css";
+@import "@fontsource/hind-siliguri/500.css";
+@import "@fontsource/hind-siliguri/600.css";
+
+/* Voxly design tokens. Components use these names only, never raw colors. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Nakshi kantha: indigo cloth, cream thread. Thread colours each carry one job:
+   madder = live / error, turmeric = primary action / selection, indigo-blue = working, leaf = done. */
+:root {
+  --bg: oklch(0.955 0.014 85);          /* unbleached cotton */
+  --surface: oklch(0.975 0.01 85);
+  --surface-2: oklch(0.925 0.016 85);
+  --sidebar: oklch(0.915 0.018 85);
+  --border: oklch(0.8 0.025 265);       /* stitch thread at rest */
+  --border-strong: oklch(0.68 0.04 265);
+  --text: oklch(0.24 0.05 270);         /* indigo ink */
+  --text-2: oklch(0.42 0.04 270);
+  --text-3: oklch(0.52 0.03 270);
+  --accent: oklch(0.66 0.14 75);        /* turmeric */
+  --accent-hover: oklch(0.61 0.14 72);
+  --accent-soft: oklch(0.92 0.05 85);
+  --accent-text: oklch(0.2 0.04 270);
+  --live: oklch(0.55 0.17 32);          /* madder */
+  --work: oklch(0.52 0.1 245);          /* indigo-blue thread */
+  --success: oklch(0.55 0.11 150);      /* leaf */
+  --danger: oklch(0.52 0.17 30);
+  --danger-soft: oklch(0.93 0.04 35);
+  --shadow-sm: 0 1px 2px oklch(0.25 0.05 270 / 0.06);
+  --shadow-md: 0 2px 4px oklch(0.25 0.05 270 / 0.06), 0 10px 28px -8px oklch(0.25 0.05 270 / 0.16);
+  --shadow-lg: 0 4px 10px oklch(0.25 0.05 270 / 0.08), 0 28px 64px -14px oklch(0.25 0.05 270 / 0.3);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: oklch(0.19 0.006 270);           /* charcoal cloth: dark but not black, barely cool */
+  --surface: oklch(0.225 0.007 270);
+  --surface-2: oklch(0.27 0.008 270);
+  --sidebar: oklch(0.165 0.005 270);
+  --border: oklch(0.35 0.01 270);
+  --border-strong: oklch(0.46 0.01 270);
+  --text: oklch(0.93 0.012 85);          /* cream thread */
+  --text-2: oklch(0.76 0.012 85);
+  --text-3: oklch(0.64 0.01 270);
+  --accent: oklch(0.77 0.13 78);
+  --accent-hover: oklch(0.82 0.12 80);
+  --accent-soft: oklch(0.3 0.045 78);
+  --accent-text: oklch(0.19 0.006 270);
+  --live: oklch(0.62 0.17 32);
+  --work: oklch(0.72 0.07 240);
+  --success: oklch(0.7 0.11 150);
+  --danger: oklch(0.66 0.16 30);
+  --danger-soft: oklch(0.3 0.06 30);
+  --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.25);
+  --shadow-md: 0 2px 4px oklch(0 0 0 / 0.25), 0 12px 28px -8px oklch(0 0 0 / 0.45);
+  --shadow-lg: 0 4px 10px oklch(0 0 0 / 0.3), 0 28px 64px -14px oklch(0 0 0 / 0.65);
+  color-scheme: dark;
+}
+
+@theme {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--text);
+  --color-ink-2: var(--text-2);
+  --color-ink-3: var(--text-3);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--accent-text);
+  --color-live: var(--live);
+  --color-work: var(--work);
+  --color-sidebar: var(--sidebar);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", "Hind Siliguri", "Noto Sans Bengali", "Bangla Sangam MN", "Nirmala UI", system-ui, sans-serif;
+  --font-display: "Hind Siliguri", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+
+  /* type scale: 12 / 13 / 14 / 16 / 20 / 28 */
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  cursor: default;
+}
+textarea, input, [data-selectable] { user-select: text; }
+:focus-visible { outline: 2px solid color-mix(in oklch, var(--accent) 45%, transparent); outline-offset: 1px; }
+::selection { background: var(--accent-soft); color: var(--text); }
+textarea, input { caret-color: var(--accent); }
+* { scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
+[lang="bn"] { font-family: "Hind Siliguri", var(--font-sans); }
+
+/* No resting outlines: shapes are separated by fill (bg < surface < surface-2). Rows in a list get only this faint rule. */
+.divide-soft > * + * { border-top: 1px solid color-mix(in oklch, var(--border) 40%, transparent); }
+.tabular { font-variant-numeric: tabular-nums; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+textarea:focus-visible, input:focus-visible { outline: none; }
+body.assistant-window { background: transparent; }
+
+@keyframes vx-pulse { 0%, 100% { transform: scale(1); opacity: .55 } 50% { transform: scale(1.35); opacity: 0 } }
+@keyframes vx-in { from { opacity: 0; transform: translateY(6px) scale(.985) } to { opacity: 1; transform: none } }
+@keyframes vx-spin { to { transform: rotate(360deg) } }
+@keyframes vx-sew { to { stroke-dashoffset: -34 } }
+@keyframes vx-close { from { stroke-dasharray: 10 7 } to { stroke-dasharray: 17 0 } }
+.vx-in { animation: vx-in 220ms var(--ease-out) both; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+}

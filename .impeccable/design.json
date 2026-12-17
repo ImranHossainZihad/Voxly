@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T21:30:28+00:00",
+  "title": "Design System: Voxly AI",
+  "extensions": {
+    "appearance": {
+      "primary": "dark",
+      "switch": "class .dark on <html>; :root holds light values",
+      "frontmatterValues": "dark"
+    },
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Charcoal Cloth",
+        "canonical": "oklch(0.19 0.006 270)",
+        "light": "oklch(0.955 0.014 85)",
+        "cssVar": "--bg",
+        "tonalRamp": [
+          "oklch(0.15 0.008 278)",
+          "oklch(0.26 0.018 278)",
+          "oklch(0.38 0.031 278)",
+          "oklch(0.49 0.043 278)",
+          "oklch(0.61 0.054 278)",
+          "oklch(0.72 0.042 278)",
+          "oklch(0.84 0.029 278)",
+          "oklch(0.95 0.016 278)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Raised Cloth",
+        "canonical": "oklch(0.225 0.007 270)",
+        "light": "oklch(0.975 0.01 85)",
+        "cssVar": "--surface",
+        "tonalRamp": [
+          "oklch(0.15 0.009 278)",
+          "oklch(0.26 0.020 278)",
+          "oklch(0.38 0.033 278)",
+          "oklch(0.49 0.047 278)",
+          "oklch(0.61 0.059 278)",
+          "oklch(0.72 0.045 278)",
+          "oklch(0.84 0.032 278)",
+          "oklch(0.95 0.018 278)"
+        ]
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Raised Cloth, Hover",
+        "canonical": "oklch(0.27 0.008 270)",
+        "light": "oklch(0.925 0.016 85)",
+        "cssVar": "--surface-2",
+        "tonalRamp": [
+          "oklch(0.15 0.010 278)",
+          "oklch(0.26 0.021 278)",
+          "oklch(0.38 0.036 278)",
+          "oklch(0.49 0.051 278)",
+          "oklch(0.61 0.064 278)",
+          "oklch(0.72 0.049 278)",
+          "oklch(0.84 0.034 278)",
+          "oklch(0.95 0.019 278)"
+        ]
+      },
+      "sidebar": {
+        "role": "neutral",
+        "displayName": "Deep Indigo",
+        "canonical": "oklch(0.165 0.005 270)",
+        "light": "oklch(0.915 0.018 85)",
+        "cssVar": "--sidebar",
+        "tonalRamp": [
+          "oklch(0.15 0.007 278)",
+          "oklch(0.26 0.016 278)",
+          "oklch(0.38 0.028 278)",
+          "oklch(0.49 0.039 278)",
+          "oklch(0.61 0.049 278)",
+          "oklch(0.72 0.038 278)",
+          "oklch(0.84 0.026 278)",
+          "oklch(0.95 0.015 278)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Resting Thread",
+        "canonical": "oklch(0.35 0.01 270)",
+        "light": "oklch(0.8 0.025 265)",
+        "cssVar": "--border",
+        "tonalRamp": [
+          "oklch(0.15 0.009 278)",
+          "oklch(0.26 0.020 278)",
+          "oklch(0.38 0.033 278)",
+          "oklch(0.49 0.047 278)",
+          "oklch(0.61 0.059 278)",
+          "oklch(0.72 0.045 278)",
+          "oklch(0.84 0.032 278)",
+          "oklch(0.95 0.018 278)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Resting Thread, Strong",
+        "canonical": "oklch(0.46 0.01 270)",
+        "light": "oklch(0.68 0.04 265)",
+        "cssVar": "--border-strong",
+        "tonalRamp": [
+          "oklch(0.15 0.009 278)",
+          "oklch(0.26 0.020 278)",
+          "oklch(0.38 0.033 278)",
+          "oklch(0.49 0.047 278)",
+          "oklch(0.61 0.059 278)",
+          "oklch(0.72 0.045 278)",
+          "oklch(0.84 0.032 278)",
+          "oklch(0.95 0.018 278)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Cream Thread",
+        "canonical": "oklch(0.93 0.012 85)",
+        "light": "oklch(0.24 0.05 270)",
+        "cssVar": "--text",
+        "tonalRamp": [
+          "oklch(0.15 0.003 88)",
+          "oklch(0.26 0.007 88)",
+          "oklch(0.38 0.011 88)",
+          "oklch(0.49 0.016 88)",
+          "oklch(0.61 0.020 88)",
+          "oklch(0.72 0.015 88)",
+          "oklch(0.84 0.011 88)",
+          "oklch(0.95 0.006 88)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Faded Cream Thread",
+        "canonical": "oklch(0.76 0.012 85)",
+        "light": "oklch(0.42 0.04 270)",
+        "cssVar": "--text-2",
+        "tonalRamp": [
+          "oklch(0.15 0.004 85)",
+          "oklch(0.26 0.008 85)",
+          "oklch(0.38 0.014 85)",
+          "oklch(0.49 0.020 85)",
+          "oklch(0.61 0.025 85)",
+          "oklch(0.72 0.019 85)",
+          "oklch(0.84 0.013 85)",
+          "oklch(0.95 0.007 85)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Quiet Thread",
+        "canonical": "oklch(0.64 0.01 270)",
+        "light": "oklch(0.52 0.03 270)",
+        "cssVar": "--text-3",
+        "tonalRamp": [
+          "oklch(0.15 0.005 278)",
+          "oklch(0.26 0.012 278)",
+          "oklch(0.38 0.020 278)",
+          "oklch(0.49 0.028 278)",
+          "oklch(0.61 0.034 278)",
+          "oklch(0.72 0.026 278)",
+          "oklch(0.84 0.018 278)",
+          "oklch(0.95 0.010 278)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Turmeric Thread",
+        "canonical": "oklch(0.77 0.13 78)",
+        "light": "oklch(0.66 0.14 75)",
+        "cssVar": "--accent",
+        "tonalRamp": [
+          "oklch(0.15 0.019 78)",
+          "oklch(0.26 0.043 78)",
+          "oklch(0.38 0.072 78)",
+          "oklch(0.49 0.102 78)",
+          "oklch(0.61 0.128 78)",
+          "oklch(0.72 0.098 78)",
+          "oklch(0.84 0.069 78)",
+          "oklch(0.95 0.039 78)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Turmeric Thread, Pressed",
+        "canonical": "oklch(0.82 0.12 80)",
+        "light": "oklch(0.61 0.14 72)",
+        "cssVar": "--accent-hover",
+        "tonalRamp": [
+          "oklch(0.15 0.018 80)",
+          "oklch(0.26 0.039 80)",
+          "oklch(0.38 0.067 80)",
+          "oklch(0.49 0.094 80)",
+          "oklch(0.61 0.118 80)",
+          "oklch(0.72 0.091 80)",
+          "oklch(0.84 0.063 80)",
+          "oklch(0.95 0.036 80)"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Turmeric Wash",
+        "canonical": "oklch(0.3 0.045 78)",
+        "light": "oklch(0.92 0.05 85)",
+        "cssVar": "--accent-soft",
+        "tonalRamp": [
+          "oklch(0.15 0.005 78)",
+          "oklch(0.26 0.012 78)",
+          "oklch(0.38 0.020 78)",
+          "oklch(0.49 0.028 78)",
+          "oklch(0.61 0.034 78)",
+          "oklch(0.72 0.026 78)",
+          "oklch(0.84 0.018 78)",
+          "oklch(0.95 0.010 78)"
+        ]
+      },
+      "on-accent": {
+        "role": "primary",
+        "displayName": "Indigo on Turmeric",
+        "canonical": "oklch(0.19 0.006 270)",
+        "light": "oklch(0.2 0.04 270)",
+        "cssVar": "--accent-text",
+        "tonalRamp": [
+          "oklch(0.15 0.008 278)",
+          "oklch(0.26 0.018 278)",
+          "oklch(0.38 0.031 278)",
+          "oklch(0.49 0.043 278)",
+          "oklch(0.61 0.054 278)",
+          "oklch(0.72 0.042 278)",
+          "oklch(0.84 0.029 278)",
+          "oklch(0.95 0.016 278)"
+        ]
+      },
+      "live": {
+        "role": "secondary",
+        "displayName": "Madder Red",
+        "canonical": "oklch(0.62 0.17 32)",
+        "light": "oklch(0.55 0.17 32)",
+        "cssVar": "--live",
+        "tonalRamp": [
+          "oklch(0.15 0.026 32)",
+          "oklch(0.26 0.056 32)",
+          "oklch(0.38 0.095 32)",
+          "oklch(0.49 0.134 32)",
+          "oklch(0.61 0.168 32)",
+          "oklch(0.72 0.129 32)",
+          "oklch(0.84 0.090 32)",
+          "oklch(0.95 0.051 32)"
+        ]
+      },
+      "work": {
+        "role": "tertiary",
+        "displayName": "Indigo-Blue Thread",
+        "canonical": "oklch(0.72 0.07 240)",
+        "light": "oklch(0.52 0.1 245)",
+        "cssVar": "--work",
+        "tonalRamp": [
+          "oklch(0.15 0.011 240)",
+          "oklch(0.26 0.023 240)",
+          "oklch(0.38 0.039 240)",
+          "oklch(0.49 0.055 240)",
+          "oklch(0.61 0.069 240)",
+          "oklch(0.72 0.053 240)",
+          "oklch(0.84 0.037 240)",
+          "oklch(0.95 0.021 240)"
+        ]
+      },
+      "success": {
+        "role": "tertiary",
+        "displayName": "Leaf Green",
+        "canonical": "oklch(0.7 0.11 150)",
+        "light": "oklch(0.55 0.11 150)",
+        "cssVar": "--success",
+        "tonalRamp": [
+          "oklch(0.15 0.017 150)",
+          "oklch(0.26 0.036 150)",
+          "oklch(0.38 0.061 150)",
+          "oklch(0.49 0.086 150)",
+          "oklch(0.61 0.108 150)",
+          "oklch(0.72 0.083 150)",
+          "oklch(0.84 0.058 150)",
+          "oklch(0.95 0.033 150)"
+        ]
+      },
+      "danger": {
+        "role": "secondary",
+        "displayName": "Madder Danger",
+        "canonical": "oklch(0.66 0.16 30)",
+        "light": "oklch(0.52 0.17 30)",
+        "cssVar": "--danger",
+        "tonalRamp": [
+          "oklch(0.15 0.024 30)",
+          "oklch(0.26 0.053 30)",
+          "oklch(0.38 0.089 30)",
+          "oklch(0.49 0.126 30)",
+          "oklch(0.61 0.158 30)",
+          "oklch(0.72 0.121 30)",
+          "oklch(0.84 0.085 30)",
+          "oklch(0.95 0.048 30)"
+        ]
+      },
+      "danger-soft": {
+        "role": "secondary",
+        "displayName": "Madder Wash",
+        "canonical": "oklch(0.3 0.06 30)",
+        "light": "oklch(0.93 0.04 35)",
+        "cssVar": "--danger-soft",
+        "tonalRamp": [
+          "oklch(0.15 0.009 30)",
+          "oklch(0.26 0.020 30)",
+          "oklch(0.38 0.033 30)",
+          "oklch(0.49 0.047 30)",
+          "oklch(0.61 0.059 30)",
+          "oklch(0.72 0.045 30)",
+          "oklch(0.84 0.032 30)",
+          "oklch(0.95 0.018 30)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "One page heading per screen; Bangla on Translate."
+      },
+      "headline": {
+        "displayName": "Wordmark",
+        "purpose": "Sidebar brand name."
+      },
+      "title": {
+        "displayName": "Group Title",
+        "purpose": "Settings group headings."
+      },
+      "body-lg": {
+        "displayName": "Reading",
+        "purpose": "Bangla and English panel text; 1.7 leading for Bangla."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "App base size."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, chips, panel labels, status."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Sidebar footer, small buttons, hints."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-sm",
+        "value": "0 1px 2px oklch(0 0 0 / 0.25)",
+        "light": "0 1px 2px oklch(0.25 0.05 270 / 0.06)",
+        "purpose": "Pressable: primary button, toggle knob."
+      },
+      {
+        "name": "shadow-md",
+        "value": "0 2px 4px oklch(0 0 0 / 0.25), 0 12px 28px -8px oklch(0 0 0 / 0.45)",
+        "light": "0 2px 4px oklch(0.25 0.05 270 / 0.06), 0 10px 28px -8px oklch(0.25 0.05 270 / 0.16)",
+        "purpose": "Raised: idle mic button."
+      },
+      {
+        "name": "shadow-lg",
+        "value": "0 4px 10px oklch(0 0 0 / 0.3), 0 28px 64px -14px oklch(0 0 0 / 0.65)",
+        "light": "0 4px 10px oklch(0.25 0.05 270 / 0.08), 0 28px 64px -14px oklch(0.25 0.05 270 / 0.3)",
+        "purpose": "Floating: toasts, assistant window."
+      }
+    ],
+    "borders": [
+      {
+        "name": "none",
+        "value": "none",
+        "purpose": "No resting border on containers, controls, chips or option cards; shapes are separated by fill tone (bg < surface < surface-2, line as hover fill)."
+      },
+      {
+        "name": "divide-soft",
+        "value": "1px solid color-mix(in oklch, var(--border) 40%, transparent)",
+        "purpose": "Row divider between list and settings-group rows (.divide-soft > * + *)."
+      },
+      {
+        "name": "assistant-edge",
+        "value": "1px solid color-mix(in oklch, var(--border) 50%, transparent)",
+        "purpose": "Faint edge on the floating assistant window only, so it reads over other apps."
+      },
+      {
+        "name": "focus",
+        "value": "outline: 2px solid color-mix(in oklch, var(--accent) 45%, transparent); outline-offset: 1px",
+        "purpose": "Global focus-visible ring; text inputs instead step their fill to surface-2."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Default easing for state transitions and entrances."
+      },
+      {
+        "name": "duration-state",
+        "value": "150ms",
+        "purpose": "Button, chip, nav and field colour and fill changes."
+      },
+      {
+        "name": "duration-panel",
+        "value": "200ms",
+        "purpose": "Panel tint, toggle, mic state changes."
+      },
+      {
+        "name": "vx-in",
+        "value": "220ms ease-out; translateY(6px) scale(.985) to none",
+        "purpose": "Entrance for toasts, error notes, assistant, onboarding steps."
+      },
+      {
+        "name": "vx-sew",
+        "value": "600ms linear infinite; stroke-dashoffset to -34",
+        "purpose": "StitchLine travelling while working; the StitchLine is the only dashed line."
+      },
+      {
+        "name": "vx-close",
+        "value": "450ms ease-out, 120ms delay; dasharray 10 7 to 17 0",
+        "purpose": "StitchLine closing when done."
+      },
+      {
+        "name": "stitch-sample",
+        "value": "140ms",
+        "purpose": "Interval for sewing a new live stitch from the voice level (16px pitch)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all animation and transition durations 1ms",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Turmeric action: Translate, Insert. One per view.",
+      "html": "<button class=\"ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"9 10 4 15 9 20\"/><path d=\"M20 4v7a4 4 0 0 1-4 4H4\"/></svg>Insert</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border:none;border-radius:9px;background:var(--accent);color:var(--accent-text);font:600 0.8125rem/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;box-shadow:var(--shadow-sm);transition:background 150ms cubic-bezier(0.22,1,0.36,1),transform 150ms cubic-bezier(0.22,1,0.36,1);cursor:default}.ds-btn-primary:hover{background:var(--accent-hover)}.ds-btn-primary:active{transform:scale(0.97)}.ds-btn-primary:focus-visible{outline:2px solid color-mix(in oklch,var(--accent) 45%,transparent);outline-offset:1px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Surface-2 fill, line fill on hover, no border: Copy, Retry.",
+      "html": "<button class=\"ds-btn-secondary\">Copy</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border:none;border-radius:9px;background:var(--surface-2);color:var(--text);font:500 0.8125rem/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;transition:background 150ms,transform 150ms}.ds-btn-secondary:hover{background:var(--border)}.ds-btn-secondary:active{transform:scale(0.97)}.ds-btn-secondary:focus-visible{outline:2px solid color-mix(in oklch,var(--accent) 45%,transparent);outline-offset:1px}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Borderless quiet action: Cancel, Regenerate.",
+      "html": "<button class=\"ds-btn-ghost\">Cancel</button>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;height:36px;padding:0 14px;border:none;border-radius:9px;background:transparent;color:var(--text-2);font:500 0.8125rem/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;transition:background 150ms,color 150ms}.ds-btn-ghost:hover{background:var(--surface-2);color:var(--text)}.ds-btn-ghost:focus-visible{outline:2px solid color-mix(in oklch,var(--accent) 45%,transparent);outline-offset:1px}"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Destructive action: danger-soft fill, danger text, no border.",
+      "html": "<button class=\"ds-btn-danger\">Delete all</button>",
+      "css": ".ds-btn-danger{display:inline-flex;align-items:center;height:36px;padding:0 14px;border:none;border-radius:9px;background:var(--danger-soft);color:var(--danger);font:500 0.8125rem/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;transition:filter 150ms,transform 150ms}.ds-btn-danger:hover{filter:brightness(1.1)}.ds-btn-danger:active{transform:scale(0.97)}.ds-btn-danger:focus-visible{outline:2px solid color-mix(in oklch,var(--accent) 45%,transparent);outline-offset:1px}"
+    },
+    {
+      "name": "Tone Chips",
+      "kind": "chip",
+      "refersTo": "chip-tone",
+      "description": "Radio group of writing tones; surface-2 fills, selected is accent-soft fill with turmeric text.",
+      "html": "<div class=\"ds-chips\" role=\"radiogroup\"><button class=\"ds-chip\" role=\"radio\" aria-checked=\"true\">Professional</button><button class=\"ds-chip\" role=\"radio\" aria-checked=\"false\">Casual</button><button class=\"ds-chip\" role=\"radio\" aria-checked=\"false\">Friendly</button></div>",
+      "css": ".ds-chips{display:flex;gap:6px}.ds-chip{height:32px;padding:0 12px;border:none;border-radius:9999px;background:var(--surface-2);color:var(--text-2);font:500 0.8125rem/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;transition:background 150ms,color 150ms}.ds-chip:hover{background:var(--border);color:var(--text)}.ds-chip[aria-checked=true]{background:var(--accent-soft);color:var(--accent)}.ds-chip:focus-visible{outline:2px solid color-mix(in oklch,var(--accent) 45%,transparent);outline-offset:1px}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Borderless surface field that steps up to surface-2 on focus.",
+      "html": "<label class=\"ds-field\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input placeholder=\"Search Bangla or English\"></label>",
+      "css": ".ds-field{display:flex;align-items:center;gap:8px;height:40px;padding:0 12px;border:none;border-radius:10px;background:var(--surface);color:var(--text-3);transition:background 150ms}.ds-field:focus-within{background:var(--surface-2)}.ds-field input{flex:1;border:none;background:transparent;outline:none;color:var(--text);caret-color:var(--accent);font:400 0.8125rem/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.ds-field input::placeholder{color:var(--text-3)}"
+    },
+    {
+      "name": "Sidebar Nav",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Sidebar items; active gets surface-2 and a turmeric icon. The sidebar is set apart by its darker tone only.",
+      "html": "<nav class=\"ds-nav\"><button class=\"ds-nav-item\" aria-current=\"page\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"m5 8 6 6\"/><path d=\"m4 14 6-6 2-3\"/><path d=\"M2 5h12\"/><path d=\"M7 2h1\"/><path d=\"m22 22-5-10-5 10\"/><path d=\"M14 18h6\"/></svg>Translate</button><button class=\"ds-nav-item\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 7v5l4 2\"/></svg>History</button></nav>",
+      "css": ".ds-nav{display:flex;flex-direction:column;gap:4px;width:204px;padding:10px;background:var(--sidebar)}.ds-nav-item{display:flex;align-items:center;gap:10px;height:36px;padding:0 12px;border:none;border-radius:9px;background:transparent;color:var(--text-2);font:400 0.8125rem/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;transition:background 150ms,color 150ms}.ds-nav-item:hover{background:var(--surface);color:var(--text)}.ds-nav-item[aria-current=page]{background:var(--surface-2);color:var(--text);font-weight:500}.ds-nav-item[aria-current=page] svg{color:var(--accent)}.ds-nav-item:focus-visible{outline:2px solid color-mix(in oklch,var(--accent) 45%,transparent);outline-offset:1px}"
+    },
+    {
+      "name": "Cloth Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Bangla / English panel; borderless surface patch, faint madder tint while listening, faint leaf tint when done.",
+      "html": "<section class=\"ds-panel\"><div class=\"ds-panel-head\">Bangla</div><p lang=\"bn\" class=\"ds-panel-text\">আমি আগামীকাল মিটিংয়ে থাকব।</p></section>",
+      "css": ".ds-panel{width:320px;border:none;border-radius:14px;background:var(--surface);transition:background 200ms}.ds-panel[data-state=live]{background:color-mix(in oklch,var(--live) 10%,var(--surface))}.ds-panel[data-state=done]{background:color-mix(in oklch,var(--success) 10%,var(--surface))}.ds-panel-head{display:flex;align-items:center;height:44px;padding:0 20px;color:var(--text-2);font:500 0.8125rem/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.ds-panel-text{margin:0;padding:0 20px 16px;color:var(--text);font:400 1.25rem/1.7 'Hind Siliguri',sans-serif}"
+    },
+    {
+      "name": "Mic Button",
+      "kind": "button",
+      "refersTo": "mic-button",
+      "description": "Turmeric circle at rest (surface-2 when quiet); madder with a soft live/25 halo that swells with the voice while recording.",
+      "html": "<button class=\"ds-mic\" aria-label=\"Start recording\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><line x1=\"12\" x2=\"12\" y1=\"19\" y2=\"22\"/></svg></button><button class=\"ds-mic\" aria-pressed=\"true\" aria-label=\"Stop recording\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><rect x=\"5\" y=\"5\" width=\"14\" height=\"14\" rx=\"2\"/></svg></button>",
+      "css": ".ds-mic{position:relative;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin:8px;border:none;border-radius:9999px;background:var(--accent);color:var(--accent-text);box-shadow:var(--shadow-md);transition:background 200ms,transform 200ms}.ds-mic:hover{background:var(--accent-hover)}.ds-mic:active{transform:scale(0.95)}.ds-mic:focus-visible{outline:2px solid color-mix(in oklch,var(--accent) 45%,transparent);outline-offset:1px}.ds-mic[aria-pressed=true]{background:var(--live);color:#fff;box-shadow:none}.ds-mic[aria-pressed=true]::before{content:'';position:absolute;inset:-6px;z-index:-1;border-radius:9999px;background:color-mix(in oklch,var(--live) 25%,transparent);transform:scale(1.08)}.ds-mic[data-quiet]{background:var(--surface-2);color:var(--text-2);box-shadow:none}.ds-mic[data-quiet]:hover{background:var(--border);color:var(--text)}"
+    },
+    {
+      "name": "StitchLine",
+      "kind": "custom",
+      "refersTo": "stitch-line",
+      "description": "Signature status line and the only dashed line: faint line stitch at rest, travelling indigo-blue while working, closed leaf when done.",
+      "html": "<div class=\"ds-stitch\"><svg width=\"100%\" height=\"28\"><line class=\"ds-stitch-idle\" x1=\"0\" y1=\"7\" x2=\"100%\" y2=\"7\"/></svg><svg width=\"100%\" height=\"28\"><line class=\"ds-stitch-work\" x1=\"0\" y1=\"14\" x2=\"100%\" y2=\"14\"/></svg><svg width=\"100%\" height=\"28\"><line class=\"ds-stitch-done\" x1=\"0\" y1=\"14\" x2=\"100%\" y2=\"14\"/></svg></div>",
+      "css": ".ds-stitch{width:360px}.ds-stitch svg{display:block}.ds-stitch line{stroke-linecap:round}.ds-stitch-idle{stroke:var(--border);stroke-opacity:.45;stroke-width:1.5;stroke-dasharray:9 7}.ds-stitch-work{stroke:var(--work);stroke-width:2.5;stroke-dasharray:10 7;animation:ds-sew 600ms linear infinite}.ds-stitch-done{stroke:var(--success);stroke-width:2.5;stroke-dasharray:17 0}@keyframes ds-sew{to{stroke-dashoffset:-34}}@media (prefers-reduced-motion:reduce){.ds-stitch-work{animation:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Nakshi Kantha",
+    "overview": "Voxly is a quilt in progress. The ground is charcoal cloth, the text is cream thread, and shapes are patches of cloth told apart by tone, not outlined. The one sewn line is the StitchLine. Speech is the needle. While the user speaks, stitches appear along one line at the pace and weight of their voice; while the engine works, the stitches travel; when the English is ready, the line pulls taut and closes in leaf green. The whole system grows from that one move.\n\nColour is thread, and each thread has one job. Turmeric is the hand that acts (primary action, selection, focus). Madder is the live needle (recording, errors). Indigo-blue is work in progress. Leaf is done. Nothing else is coloured, so state can always be read from colour alone. Density is calm and desktop-native: a darker indigo sidebar, a wide work area, generous panel insets, and the system sans for UI so the app feels at home on macOS and Windows. Bangla is first-class: it is set in Hind Siliguri at large sizes and loose leading, and the main heading is in Bangla.\n\nDark (charcoal cloth, near-neutral, not black) is the primary appearance. Light is unbleached cotton with indigo ink and the same threads dyed deeper; every token flips under `.dark`, so components never branch on theme. The system rejects the category default it was built against: a graphite utility with one violet accent and a glowing mic.",
+    "keyCharacteristics": [
+      "Charcoal cloth ground, cream thread text, four thread colours with one job each.",
+      "No outlines: containers, controls and chips are separated by fill tone (`bg` < `surface` < `surface-2` < `line` on hover); list rows get a faint 1px rule.",
+      "The StitchLine status line is the signature: sewn by the voice, travelling while working, closing when done.",
+      "Hind Siliguri for Bangla and display; system sans for UI.",
+      "Flat at rest; shadows only on the things that float or must be pressed."
+    ],
+    "rules": [
+      {
+        "name": "The One Thread, One Job Rule",
+        "body": "Turmeric acts, madder is live, indigo-blue works, leaf is done. A thread colour never decorates, and no fifth accent is added.",
+        "section": "colors"
+      },
+      {
+        "name": "The Token-Only Rule",
+        "body": "Components use the semantic tokens only, never raw colours; theme switching is done entirely by the `.dark` token swap.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bangla First Rule",
+        "body": "Bangla is never set smaller than the English beside it, and always in Hind Siliguri with at least 1.7 leading in reading areas.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "No uppercase labels, tracking or eyebrows; hierarchy comes from size and weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Cloth Rule",
+        "body": "Panels, cards and settings groups carry no shadow. Only floating windows, toasts and pressable primary controls lift.",
+        "section": "elevation"
+      },
+      {
+        "name": "The No Outline Rule",
+        "body": "Nothing has a resting border. Panels, groups, cards and lists are `surface` patches on `bg`; controls, chips and option cards are `surface-2` fills, with `line` on hover. List rows divide with one faint 1px rule (`.divide-soft`). The StitchLine is the only dashed line in the app. The one exception is the floating assistant window, which keeps a faint 1px `line`/50 edge so it reads over other apps.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Taut Thread Rule",
+        "body": "State is shown by fill and colour, never by an outline: selected is `accent-soft` fill with turmeric text or icon, listening is a faint madder tint, done is a faint leaf tint. Keyboard focus is a thin 2px turmeric ring at 45% with a 1px offset, so focus never makes a control look bigger.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** separate shapes by fill tone only; keep the StitchLine as the single dashed line. **Don't** add borders or outlines to containers, controls or chips, and never nest one outline inside another.",
+      "**Do** give each thread colour its one job: turmeric acts, madder is live, indigo-blue works, leaf is done.",
+      "**Do** keep one turmeric primary action per view, with indigo text on it.",
+      "**Do** set Bangla in Hind Siliguri at the larger size with 1.7 leading, and mark it `lang=\"bn\"`.",
+      "**Do** show every engine state on the StitchLine and in the status text, in its thread colour.",
+      "**Do** keep motion short (150-220ms, ease-out `cubic-bezier(0.22, 1, 0.36, 1)`) and let reduced motion collapse it."
+    ],
+    "donts": [
+      "**Don't** use solid hairline rules at rest; the world is sewn.",
+      "**Don't** add a fifth accent, gradients or glow: no violet accent, no glowing mic, no graphite ground.",
+      "**Don't** put shadows on panels, cards or settings groups.",
+      "**Don't** use raw colours in components; use the semantic tokens so the `.dark` swap stays the only theme switch.",
+      "**Don't** use uppercase eyebrows or tracked labels."
+    ]
+  }
+}
