@@ -10,8 +10,8 @@ jobs:
   mac:
     runs-on: macos-15 # Apple Silicon
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
@@ -22,10 +22,18 @@ jobs:
       - run: npm test
       - run: cargo test --manifest-path src-tauri/Cargo.toml
       # Ad hoc signature: without one, macOS calls a downloaded app damaged.
-      - run: npx tauri build --bundles app,dmg --config '{"bundle":{"macOS":{"signingIdentity":"-"}}}'
+      - name: Build the app
+        run: |
+          set -o pipefail
+          npx tauri build --bundles app --config '{"bundle":{"macOS":{"signingIdentity":"-"}}}' 2>&1 | tee build.log ||
+            { echo "::error::$(tail -n 25 build.log | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"; exit 1; }
+      - name: Make the DMG
+        run: |
+          mkdir dmg && cp -R "src-tauri/target/release/bundle/macos/Voxly AI.app" dmg/ && ln -s /Applications dmg/Applications
+          # hdiutil sometimes answers "Resource busy"
+          for i in 1 2 3; do hdiutil create -volname "Voxly AI" -srcfolder dmg -format UDZO -ov Voxly-AI.dmg && break; sleep 10; done
       - name: Check the app inside the DMG
         run: |
-          cp src-tauri/target/release/bundle/dmg/*.dmg Voxly-AI.dmg
           hdiutil attach -nobrowse -mountpoint /tmp/dmg Voxly-AI.dmg
           cp -R "/tmp/dmg/Voxly AI.app" /tmp/
           hdiutil detach /tmp/dmg
