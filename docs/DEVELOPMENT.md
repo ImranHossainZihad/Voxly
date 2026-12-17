@@ -35,7 +35,12 @@ hash=$(/usr/bin/openssl x509 -in cert.pem -noout -fingerprint -sha1 | sed 's/.*=
 echo "identifier \"ai.voxly.app\" and certificate leaf = H\"$hash\"" > rule.txt && csreq -r rule.txt -b rule.bin
 chmod 600 *.pem
 ```
-This is for your own Mac only. To give the app to others, it needs an Apple Developer ID and notarization.
+This is for your own Mac only.
+
+## Release a DMG for others
+Raise `version` in `src-tauri/tauri.conf.json`, commit, then `git tag v0.2.0 && git push origin main v0.2.0` with the same number. GitHub builds the app and publishes it (`.github/workflows/release.yml`). The link always gives the newest version: https://github.com/ImranHossainZihad/Voxly/releases/latest/download/Voxly-AI.dmg
+
+These builds are signed ad hoc: people must press "Open Anyway" once, and give the permissions again after an update. An Apple Developer ID with notarization would end both.
 
 ## Conventions
 - Business logic lives in Rust (`src-tauri/src`) or in `src/services`/`src/hooks`, never in screens.

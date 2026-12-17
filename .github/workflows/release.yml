@@ -1,0 +1,39 @@
+# Push a tag like v0.1.0: builds the Mac app and publishes it as a release. The link to the newest one never changes:
+# https://github.com/ImranHossainZihad/Voxly/releases/latest/download/Voxly-AI.dmg
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  mac:
+    runs-on: macos-15 # Apple Silicon
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: The tag must match the app's version
+        run: test "$GITHUB_REF_NAME" = "v$(jq -r .version src-tauri/tauri.conf.json)"
+      - run: rustup update stable --no-self-update && rustup default stable
+      - run: npm ci
+      - run: npm test
+      - run: cargo test --manifest-path src-tauri/Cargo.toml
+      # Ad hoc signature: without one, macOS calls a downloaded app damaged.
+      - run: npx tauri build --bundles app,dmg --config '{"bundle":{"macOS":{"signingIdentity":"-"}}}'
+      - name: Check the app inside the DMG
+        run: |
+          cp src-tauri/target/release/bundle/dmg/*.dmg Voxly-AI.dmg
+          hdiutil attach -nobrowse -mountpoint /tmp/dmg Voxly-AI.dmg
+          cp -R "/tmp/dmg/Voxly AI.app" /tmp/
+          hdiutil detach /tmp/dmg
+          codesign --verify --strict --deep -v "/tmp/Voxly AI.app"
+          "/tmp/Voxly AI.app/Contents/MacOS/voxly" &
+          sleep 10
+          kill $! # fails if the app has stopped by itself
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" Voxly-AI.dmg --title "Voxly AI ${GITHUB_REF_NAME#v}" --notes-file docs/INSTALL.md
